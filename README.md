@@ -1,4 +1,3 @@
-%%writefile README.md
 ---
 title: Heat Flux Imputation (x_e_out)
 emoji: 🔥
